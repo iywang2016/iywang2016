@@ -18,6 +18,12 @@ I'm working towards my master's in Computer Science at the University of Washing
 
 ## Project Contributions
 
+### 🔐 C_Squared Password Manager
+
+    https://github.com/iywang2016/C-Squared-Password-Manager
+
+Moving the world towards more secure passwords, one demeaning minigame at a time!
+
 ### 🎵 Rhythm-ix
 
     https://github.com/hcp-uw/rhythmix
